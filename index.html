@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ankush Singh · AI/ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a href="#" class="logo">AS</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-badge">AI/ML Engineer</span>
+            <h1 class="hero-title">
+              Ankush <span class="accent">Singh</span>
+            </h1>
+            <p class="hero-headline">
+              AI/ML Engineer · Generative AI · Machine Learning
+            </p>
+            <p class="hero-description">
+              Building intelligent systems and scalable AI solutions. I turn complex problems into elegant, production-ready models and applications.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary">
+                View Projects
+                <span class="btn-arrow">→</span>
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                Contact Me
+              </a>
+              <a href="#" class="btn btn-ghost" id="downloadResume">
+                Download Resume
+                <span class="btn-arrow">↓</span>
+              </a>
+            </div>
+            <div class="hero-socials">
+              <a href="https://github.com/ankushnanshal" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/ankush-singh-8956b7332/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <div class="photo-frame">
+              <div class="photo-placeholder">
+                <span>AS</span>
+              </div>
+              <div class="photo-glow"></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-scroll-indicator">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-header">
+          <span class="section-label">Selected Work</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card-inner">
+              <div class="project-card-tag">Generative AI</div>
+              <h3 class="project-card-title">LLM-Powered Research Assistant</h3>
+              <p class="project-card-desc">
+                A retrieval-augmented generation pipeline that answers domain-specific queries with source-backed citations.
+              </p>
+              <div class="project-card-meta">
+                <span>Python</span><span>LangChain</span><span>FAISS</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-inner">
+              <div class="project-card-tag">Machine Learning</div>
+              <h3 class="project-card-title">Real-Time Anomaly Detection</h3>
+              <p class="project-card-desc">
+                Streaming anomaly detection service using isolation forests and adaptive thresholding for high-throughput data.
+              </p>
+              <div class="project-card-meta">
+                <span>Python</span><span>Kafka</span><span>Scikit-learn</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-inner">
+              <div class="project-card-tag">Deep Learning</div>
+              <h3 class="project-card-title">Vision-Based Quality Inspection</h3>
+              <p class="project-card-desc">
+                Fine-tuned CNN ensemble for detecting surface defects on manufacturing lines with edge deployment support.
+              </p>
+              <div class="project-card-meta">
+                <span>PyTorch</span><span>OpenCV</span><span>ONNX</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="contact-content">
+          <span class="section-label">Get in Touch</span>
+          <h2 class="section-title">Let's build something intelligent.</h2>
+          <p class="contact-text">
+            I'm open to collaborations, research opportunities, and full-time roles in AI/ML.
+          </p>
+          <div class="contact-actions">
+            <a href="https://www.linkedin.com/in/ankush-singh-8956b7332/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Connect on LinkedIn
+              <span class="btn-arrow">→</span>
+            </a>
+            <a href="https://github.com/ankushnanshal" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              View GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span class="footer-name">Ankush Singh</span>
+        <span class="footer-copy">AI/ML Engineer · Generative AI · Machine Learning</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
