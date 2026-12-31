@@ -6,7 +6,7 @@
   const navLinks = document.getElementById('navLinks');
   const navLinkEls = document.querySelectorAll('.nav-link');
   const revealElements = document.querySelectorAll(
-    '.hero-text, .hero-photo, .section-header, .project-card, .contact-content'
+    '.hero-text, .hero-photo, .section-header, .about-grid, .education-card, .timeline-item, .skill-category, .project-card, .cert-card, .contact-content'
   );
   const downloadResumeBtn = document.getElementById('downloadResume');
 
@@ -90,7 +90,7 @@
 
   revealElements.forEach(function (el, index) {
     el.classList.add('reveal');
-    el.style.transitionDelay = (index % 4) * 0.08 + 's';
+    el.style.transitionDelay = (index % 6) * 0.06 + 's';
     revealObserver.observe(el);
   });
 
