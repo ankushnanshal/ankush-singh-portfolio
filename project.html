@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Details · Ankush Singh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="project-style.css" />
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="logo">AS</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html#home" class="nav-link">Home</a>
+          <a href="index.html#projects" class="nav-link active">Projects</a>
+          <a href="index.html#contact" class="nav-link">Contact</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="project-hero">
+        <div class="project-hero-inner">
+          <a href="index.html#projects" class="project-back-link">← Back to Projects</a>
+          <div class="project-hero-tag" id="projectCategory"></div>
+          <h1 class="project-hero-title" id="projectTitle"></h1>
+          <p class="project-hero-desc" id="projectDescription"></p>
+          <div class="project-hero-meta" id="projectTech"></div>
+          <div class="project-hero-actions">
+            <a href="#" id="projectGithub" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub <span class="btn-arrow">→</span></a>
+            <a href="#" id="projectLive" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Live Demo</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <div class="project-section-inner">
+          <div class="project-detail-grid">
+            <div class="project-detail-main">
+              <div class="project-detail-block">
+                <h2 class="project-detail-title">Key Features</h2>
+                <ul class="project-feature-list" id="projectFeatures"></ul>
+              </div>
+              <div class="project-detail-block">
+                <h2 class="project-detail-title">Screenshots</h2>
+                <div class="project-screenshots" id="projectScreenshots"></div>
+              </div>
+            </div>
+            <aside class="project-detail-sidebar">
+              <div class="project-detail-block">
+                <h2 class="project-detail-title">Demo &amp; Walkthrough</h2>
+                <div id="projectVideoContainer"></div>
+              </div>
+              <div class="project-detail-block">
+                <h2 class="project-detail-title">Technologies</h2>
+                <div class="project-tech-list" id="projectTechSidebar"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span class="footer-name">Ankush Singh</span>
+        <span class="footer-copy">AI/ML Engineer · Generative AI · Machine Learning</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="project-script.js"></script>
+</body>
+</html>

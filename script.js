@@ -6,7 +6,7 @@
   const navLinks = document.getElementById('navLinks');
   const navLinkEls = document.querySelectorAll('.nav-link');
   const revealElements = document.querySelectorAll(
-    '.hero-text, .hero-photo, .section-header, .about-grid, .education-card, .timeline-item, .skill-category, .project-card, .cert-card, .contact-content'
+    '.hero-text, .hero-photo, .section-header, .about-grid, .education-card, .timeline-item, .skill-category, .project-card, .demo-card, .cert-card, .contact-content'
   );
   const downloadResumeBtn = document.getElementById('downloadResume');
 
