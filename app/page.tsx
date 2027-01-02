@@ -1,7 +1,7 @@
-import Link from 'next/link';
-import NavbarClient from './NavbarClient';
-import RevealOnScroll from './RevealOnScroll';
-import ResumeButton from './ResumeButton';
+import Link from 'next/link'
+import NavbarClient from './NavbarClient'
+import RevealOnScroll from './RevealOnScroll'
+import ResumeButton from './ResumeButton'
 
 const projects = [
   {
@@ -44,7 +44,7 @@ const projects = [
     meta: ['Python', 'Scikit-learn', 'Flask', 'NLP'],
     github: 'https://github.com/ankushnanshal/Fake-Job-Posting-Detection',
   },
-];
+]
 
 const demos = [
   {
@@ -72,7 +72,7 @@ const demos = [
     title: 'Fraudulent Job Posting Classifier',
     desc: 'Watch the Random Forest classifier identify scam job listings in real time.',
   },
-];
+]
 
 const skills = [
   {
@@ -135,7 +135,7 @@ const skills = [
       </svg>
     ),
   },
-];
+]
 
 const certifications = [
   { title: 'Machine Learning Specialization', issuer: 'Coursera · DeepLearning.AI' },
@@ -147,13 +147,13 @@ const certifications = [
   { title: 'Data Analysis with Pandas', issuer: 'Coursera' },
   { title: 'Full Stack Web Development', issuer: 'Udemy' },
   { title: 'Docker Fundamentals', issuer: 'Docker' },
-];
+]
 
 const GithubIcon = () => (
   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
   </svg>
-);
+)
 
 const LinkedinIcon = () => (
   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -161,7 +161,7 @@ const LinkedinIcon = () => (
     <rect x="2" y="9" width="4" height="12" />
     <circle cx="4" cy="4" r="2" />
   </svg>
-);
+)
 
 const FormIcon = () => (
   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -171,19 +171,18 @@ const FormIcon = () => (
     <line x1="16" y1="17" x2="8" y2="17" />
     <polyline points="10 9 9 9 8 9" />
   </svg>
-);
+)
 
 const PlayIcon = () => (
   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
     <polygon points="5 3 19 12 5 21 5 3" />
   </svg>
-);
+)
 
 export default function Home() {
   return (
     <div className="site-wrapper">
       <NavbarClient />
-
       <main>
         <section id="home" className="hero">
           <div className="hero-content">
@@ -192,13 +191,9 @@ export default function Home() {
               <h1 className="hero-title">
                 Ankush <span className="accent">Singh</span>
               </h1>
-              <p className="hero-headline">
-                AI/ML Engineer · Generative AI · Machine Learning
-              </p>
+              <p className="hero-headline">AI/ML Engineer · Generative AI · Machine Learning</p>
               <p className="hero-description">
-                Building intelligent systems and scalable AI solutions. I turn
-                complex problems into elegant, production-ready models and
-                applications.
+                Building intelligent systems and scalable AI solutions. I turn complex problems into elegant, production-ready models and applications.
               </p>
               <div className="hero-cta-group">
                 <a href="#projects" className="btn btn-primary">
@@ -210,23 +205,14 @@ export default function Home() {
                 <ResumeButton />
               </div>
               <div className="hero-socials">
-                <a
-                  href="https://github.com/ankushnanshal"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-link"
-                  aria-label="GitHub"
-                >
+                <a href="https://github.com/ankushnanshal" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="GitHub">
                   <GithubIcon />
                 </a>
-                <a
-                  href="https://www.linkedin.com/in/ankush-singh-8956b7332/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-link"
-                  aria-label="LinkedIn"
-                >
+                <a href="https://www.linkedin.com/in/ankush-singh-8956b7332/" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="LinkedIn">
                   <LinkedinIcon />
+                </a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSebIiF4pXMsluaulDkRuKA4953M4wgRjT7sxn4ZTtFiYfOoBg/viewform?usp=sharing&ouid=106118100575046028008" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="G-Form">
+                  <FormIcon />
                 </a>
               </div>
             </div>
@@ -235,13 +221,13 @@ export default function Home() {
                 <div className="photo-placeholder">
                   <span>AS</span>
                 </div>
-                <div className="photo-glow"></div>
+                <div className="photo-glow" />
               </div>
             </div>
           </div>
           <div className="hero-scroll-indicator">
             <span>Scroll</span>
-            <div className="scroll-line"></div>
+            <div className="scroll-line" />
           </div>
         </section>
 
@@ -253,22 +239,13 @@ export default function Home() {
           <div className="about-grid">
             <div className="about-text">
               <p className="about-lead">
-                I&apos;m a Computer Science student at IET Lucknow, passionate
-                about turning ideas into intelligent systems that solve real
-                problems.
+                I&apos;m a Computer Science student at IET Lucknow, passionate about turning ideas into intelligent systems that solve real problems.
               </p>
               <p className="about-body">
-                My work focuses on Artificial Intelligence, Machine Learning,
-                Generative AI, Retrieval-Augmented Generation (RAG), and
-                Computer Vision. I enjoy exploring the full lifecycle of ML
-                projects — from data preparation and model design to deployment
-                and iteration.
+                My work focuses on Artificial Intelligence, Machine Learning, Generative AI, Retrieval-Augmented Generation (RAG), and Computer Vision. I enjoy exploring the full lifecycle of ML projects — from data preparation and model design to deployment and iteration.
               </p>
               <p className="about-body">
-                I care about clean code, measurable results, and building things
-                that are both technically solid and genuinely useful. I&apos;m
-                always learning, always experimenting, and always looking for
-                opportunities to apply AI to meaningful challenges.
+                I care about clean code, measurable results, and building things that are both technically solid and genuinely useful. I&apos;m always learning, always experimenting, and always looking for opportunities to apply AI to meaningful challenges.
               </p>
             </div>
             <aside className="about-facts">
@@ -278,15 +255,11 @@ export default function Home() {
               </div>
               <div className="fact-card">
                 <span className="fact-label">Focus Areas</span>
-                <span className="fact-value">
-                  AI · ML · Generative AI · RAG · Computer Vision
-                </span>
+                <span className="fact-value">AI · ML · Generative AI · RAG · Computer Vision</span>
               </div>
               <div className="fact-card">
                 <span className="fact-label">Currently</span>
-                <span className="fact-value">
-                  Building production-ready AI solutions
-                </span>
+                <span className="fact-value">Building production-ready AI solutions</span>
               </div>
             </aside>
           </div>
@@ -306,14 +279,10 @@ export default function Home() {
             </div>
             <div className="education-body">
               <div className="education-top">
-                <h3 className="education-degree">
-                  B.Tech in Computer Science and Engineering
-                </h3>
+                <h3 className="education-degree">B.Tech in Computer Science and Engineering</h3>
                 <span className="education-period">2024 – 2028</span>
               </div>
-              <p className="education-institution">
-                Institute of Engineering and Technology (IET), Lucknow
-              </p>
+              <p className="education-institution">Institute of Engineering and Technology (IET), Lucknow</p>
             </div>
           </div>
         </section>
@@ -325,42 +294,38 @@ export default function Home() {
           </div>
           <div className="timeline">
             <div className="timeline-item">
-              <div className="timeline-marker"></div>
+              <div className="timeline-marker" />
               <div className="timeline-content">
                 <div className="timeline-top">
                   <h3 className="timeline-role">AI/ML Engineer Intern</h3>
                   <span className="timeline-company">Innovgeist</span>
                 </div>
                 <p className="timeline-desc">
-                  Worked on applied machine learning and AI engineering tasks,
-                  contributing to model development and practical AI solutions.
+                  Worked on applied machine learning and AI engineering tasks, contributing to model development and practical AI solutions.
                 </p>
               </div>
             </div>
             <div className="timeline-item">
-              <div className="timeline-marker"></div>
+              <div className="timeline-marker" />
               <div className="timeline-content">
                 <div className="timeline-top">
                   <h3 className="timeline-role">AI/ML Intern</h3>
                   <span className="timeline-company">3Skill</span>
                 </div>
                 <p className="timeline-desc">
-                  Focused on AI and machine learning fundamentals, building
-                  hands-on projects and experimenting with real-world datasets.
+                  Focused on AI and machine learning fundamentals, building hands-on projects and experimenting with real-world datasets.
                 </p>
               </div>
             </div>
             <div className="timeline-item">
-              <div className="timeline-marker"></div>
+              <div className="timeline-marker" />
               <div className="timeline-content">
                 <div className="timeline-top">
                   <h3 className="timeline-role">Machine Learning Intern</h3>
                   <span className="timeline-company">Fox Trading</span>
                 </div>
                 <p className="timeline-desc">
-                  Applied machine learning techniques to trading-related data
-                  problems, exploring predictive modeling and data-driven
-                  analysis.
+                  Applied machine learning techniques to trading-related data problems, exploring predictive modeling and data-driven analysis.
                 </p>
               </div>
             </div>
@@ -374,14 +339,14 @@ export default function Home() {
           </div>
           <div className="skills-grid">
             {skills.map((cat) => (
-              <div key={cat.title} className="skill-category">
+              <div className="skill-category" key={cat.title}>
                 <div className="skill-category-header">
                   <span className="skill-icon">{cat.icon}</span>
                   <h3 className="skill-category-title">{cat.title}</h3>
                 </div>
                 <div className="skill-tags">
                   {cat.tags.map((t) => (
-                    <span key={t} className="skill-tag">
+                    <span className="skill-tag" key={t}>
                       {t}
                     </span>
                   ))}
@@ -398,7 +363,7 @@ export default function Home() {
           </div>
           <div className="projects-grid" id="projectsGrid">
             {projects.map((p) => (
-              <article key={p.id} className="project-card">
+              <article className="project-card" key={p.id}>
                 <div className="project-card-inner">
                   <div className="project-card-tag">{p.tag}</div>
                   <h3 className="project-card-title">{p.title}</h3>
@@ -409,18 +374,10 @@ export default function Home() {
                     ))}
                   </div>
                   <div className="project-card-actions">
-                    <Link
-                      href={`/project/${p.id}`}
-                      className="project-card-link"
-                    >
+                    <Link href={`/project/${p.id}`} className="project-card-link">
                       View Details →
                     </Link>
-                    <a
-                      href={p.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-card-link project-card-link--secondary"
-                    >
+                    <a href={p.github} target="_blank" rel="noopener noreferrer" className="project-card-link project-card-link--secondary">
                       GitHub
                     </a>
                   </div>
@@ -437,7 +394,7 @@ export default function Home() {
           </div>
           <div className="demo-grid">
             {demos.map((d) => (
-              <article key={d.tag} className="demo-card">
+              <article className="demo-card" key={d.tag}>
                 <div className="demo-card-inner">
                   <div className="demo-card-tag">{d.tag}</div>
                   <h3 className="demo-card-title">{d.title}</h3>
@@ -459,7 +416,7 @@ export default function Home() {
           </div>
           <div className="certifications-grid">
             {certifications.map((c) => (
-              <article key={c.title} className="cert-card">
+              <article className="cert-card" key={c.title}>
                 <div className="cert-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                     <circle cx="12" cy="8" r="6" />
@@ -477,62 +434,26 @@ export default function Home() {
           <div className="contact-content">
             <span className="section-label">Get in Touch</span>
             <h2 className="section-title">Let&apos;s build something intelligent.</h2>
-            <p className="contact-text">
-              I&apos;m open to collaborations, research opportunities, and
-              full-time roles in AI/ML.
-            </p>
+            <p className="contact-text">I&apos;m open to collaborations, research opportunities, and full-time roles in AI/ML.</p>
             <div className="contact-actions">
-              <a
-                href="https://www.linkedin.com/in/ankush-singh-8956b7332/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary"
-              >
+              <a href="https://www.linkedin.com/in/ankush-singh-8956b7332/" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
                 Connect on LinkedIn <span className="btn-arrow">→</span>
               </a>
-              <a
-                href="https://github.com/ankushnanshal"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-outline"
-              >
+              <a href="https://github.com/ankushnanshal" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
                 View GitHub
               </a>
-              <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLSebIiF4pXMsluaulDkRuKA4953M4wgRjT7sxn4ZTtFiYfOoBg/viewform?usp=sharing&ouid=106118100575046028008"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-outline"
-              >
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSebIiF4pXMsluaulDkRuKA4953M4wgRjT7sxn4ZTtFiYfOoBg/viewform?usp=sharing&ouid=106118100575046028008" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
                 Fill G-Form
               </a>
             </div>
             <div className="contact-socials">
-              <a
-                href="https://github.com/ankushnanshal"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link"
-                aria-label="GitHub"
-              >
+              <a href="https://github.com/ankushnanshal" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="GitHub">
                 <GithubIcon />
               </a>
-              <a
-                href="https://www.linkedin.com/in/ankush-singh-8956b7332/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link"
-                aria-label="LinkedIn"
-              >
+              <a href="https://www.linkedin.com/in/ankush-singh-8956b7332/" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="LinkedIn">
                 <LinkedinIcon />
               </a>
-              <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLSebIiF4pXMsluaulDkRuKA4953M4wgRjT7sxn4ZTtFiYfOoBg/viewform?usp=sharing&ouid=106118100575046028008"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link"
-                aria-label="G-Form"
-              >
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSebIiF4pXMsluaulDkRuKA4953M4wgRjT7sxn4ZTtFiYfOoBg/viewform?usp=sharing&ouid=106118100575046028008" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="G-Form">
                 <FormIcon />
               </a>
             </div>
@@ -543,13 +464,11 @@ export default function Home() {
       <footer className="footer">
         <div className="footer-inner">
           <span className="footer-name">Ankush Singh</span>
-          <span className="footer-copy">
-            AI/ML Engineer · Generative AI · Machine Learning
-          </span>
+          <span className="footer-copy">AI/ML Engineer · Generative AI · Machine Learning</span>
         </div>
       </footer>
 
       <RevealOnScroll />
     </div>
-  );
+  )
 }

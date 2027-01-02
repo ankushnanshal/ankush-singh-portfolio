@@ -1,134 +1,108 @@
-'use client';
+'use client'
 
-import { useEffect, useState } from 'react';
-import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react'
 
-const sectionIds = [
-  'home',
-  'about',
-  'education',
-  'experience',
-  'skills',
-  'projects',
-  'certifications',
-  'contact',
-];
+const links = [
+  { href: '#home', label: 'Home' },
+  { href: '#about', label: 'About' },
+  { href: '#education', label: 'Education' },
+  { href: '#experience', label: 'Experience' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#certifications', label: 'Certifications' },
+  { href: '#contact', label: 'Contact' },
+]
 
 export default function NavbarClient() {
-  const pathname = usePathname();
-  const isProjectPage = pathname?.startsWith('/project');
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState('home');
-  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+  const [active, setActive] = useState('#home')
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
+    function onScroll() {
+      setScrolled(window.scrollY > 20)
 
-      if (isProjectPage) return;
+      const sections = document.querySelectorAll('section[id]')
+      const scrollPos = window.scrollY + 120
+      let current = ''
 
-      const scrollPos = window.scrollY + 120;
-      let current = '';
-
-      sectionIds.forEach((id) => {
-        const el = document.getElementById(id);
-        if (!el) return;
-        const top = el.offsetTop;
-        const height = el.offsetHeight;
+      sections.forEach((section) => {
+        const el = section as HTMLElement
+        const top = el.offsetTop
+        const height = el.offsetHeight
         if (scrollPos >= top && scrollPos < top + height) {
-          current = id;
+          current = el.id
         }
-      });
+      })
 
-      if (current) setActiveSection(current);
-    };
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4
 
-    handleScroll();
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, [isProjectPage]);
+      if (atBottom) {
+        setActive('#contact')
+      } else if (current) {
+        setActive(`#${current}`)
+      }
+    }
+
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   useEffect(() => {
-    const handleKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setMenuOpen(false);
-    };
-    window.addEventListener('keydown', handleKey);
-    return () => window.removeEventListener('keydown', handleKey);
-  }, []);
+    function onClick(event: MouseEvent) {
+      const target = event.target as Node
+      const nav = document.getElementById('navLinks')
+      const toggle = document.getElementById('menuToggle')
+      if (nav && toggle && !nav.contains(target) && !toggle.contains(target) && open) {
+        setOpen(false)
+      }
+    }
+    function onKey(event: KeyboardEvent) {
+      if (event.key === 'Escape') setOpen(false)
+    }
+    document.addEventListener('click', onClick)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('click', onClick)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [open])
 
-  const closeMenu = () => setMenuOpen(false);
-
-  if (isProjectPage) {
-    return (
-      <header className={`navbar${scrolled ? ' scrolled' : ''}`}>
-        <div className="navbar-inner">
-          <a href="/" className="logo">
-            AS
-          </a>
-          <nav className={`nav-links${menuOpen ? ' open' : ''}`} id="navLinks">
-            <a href="/#home" className="nav-link">
-              Home
-            </a>
-            <a href="/#projects" className="nav-link active">
-              Projects
-            </a>
-            <a href="/#contact" className="nav-link">
-              Contact
-            </a>
-          </nav>
-          <button
-            className={`menu-toggle${menuOpen ? ' open' : ''}`}
-            onClick={() => setMenuOpen((v) => !v)}
-            aria-label="Toggle menu"
-            aria-expanded={menuOpen}
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </header>
-    );
+  function handleLinkClick() {
+    setOpen(false)
   }
 
   return (
     <header className={`navbar${scrolled ? ' scrolled' : ''}`}>
       <div className="navbar-inner">
-        <a href="#home" className="logo" onClick={closeMenu}>
+        <a href="#home" className="logo">
           AS
         </a>
-        <nav className={`nav-links${menuOpen ? ' open' : ''}`} id="navLinks">
-          {[
-            { id: 'home', label: 'Home' },
-            { id: 'about', label: 'About' },
-            { id: 'education', label: 'Education' },
-            { id: 'experience', label: 'Experience' },
-            { id: 'skills', label: 'Skills' },
-            { id: 'projects', label: 'Projects' },
-            { id: 'certifications', label: 'Certifications' },
-            { id: 'contact', label: 'Contact' },
-          ].map((item) => (
+        <nav className={`nav-links${open ? ' open' : ''}`} id="navLinks">
+          {links.map((link) => (
             <a
-              key={item.id}
-              href={`#${item.id}`}
-              className={`nav-link${activeSection === item.id ? ' active' : ''}`}
-              onClick={closeMenu}
+              key={link.href}
+              href={link.href}
+              className={`nav-link${active === link.href ? ' active' : ''}`}
+              onClick={handleLinkClick}
             >
-              {item.label}
+              {link.label}
             </a>
           ))}
         </nav>
         <button
-          className={`menu-toggle${menuOpen ? ' open' : ''}`}
-          onClick={() => setMenuOpen((v) => !v)}
+          className={`menu-toggle${open ? ' open' : ''}`}
+          id="menuToggle"
           aria-label="Toggle menu"
-          aria-expanded={menuOpen}
+          onClick={() => setOpen((v) => !v)}
         >
-          <span></span>
-          <span></span>
-          <span></span>
+          <span />
+          <span />
+          <span />
         </button>
       </div>
     </header>
-  );
+  )
 }
